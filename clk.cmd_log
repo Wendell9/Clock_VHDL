@@ -1,0 +1,2 @@
+xst -intstyle ise -ifn "/home/ise/Clock/clk.xst" -ofn "/home/ise/Clock/clk.syr" 
+xst -intstyle ise -ifn "/home/ise/Clock/clk.xst" -ofn "/home/ise/Clock/clk.syr" 

@@ -1,0 +1,2 @@
+vhdl isim_temp "clk.vhd"
+vhdl isim_temp "test_clk.vhd"

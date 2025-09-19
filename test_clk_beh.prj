@@ -1,0 +1,2 @@
+vhdl work "clk.vhd"
+vhdl work "test_clk.vhd"

@@ -1,0 +1,1 @@
+-intstyle "ise" -incremental -lib "secureip" -o "/home/ise/Clock/test_clk_isim_beh.exe" -prj "/home/ise/Clock/test_clk_beh.prj" "work.test_clk" 
